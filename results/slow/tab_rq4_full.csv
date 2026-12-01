@@ -1,0 +1,81 @@
+$\alpha$,Rule,Weights,$s$,Calls saved (\%),Time saved per query (\%),Break-even queries,Net saving at $10^6$ (\%)
+0.01,Interval,"weighted, est. (LR)",0,56.3,56.3,"21,725",55.0
+0.01,Interval,"weighted, est. (LR)",0.25,49.6,49.5,"24,669",48.3
+0.01,Interval,"weighted, est. (LR)",0.5,43.7,43.7,"27,943",42.5
+0.01,Interval,"weighted, est. (LR)",0.75,34.7,36.1,"33,901",34.8
+0.01,Interval,"weighted, est. (LR)",1,27.8,30.9,"39,513",29.7
+0.01,CRC,"weighted, est. (LR)",0,89.8,89.7,"13,625",88.5
+0.01,CRC,"weighted, est. (LR)",0.25,86.5,86.4,"14,151",85.2
+0.01,CRC,"weighted, est. (LR)",0.5,81.5,81.6,"14,982",80.4
+0.01,CRC,"weighted, est. (LR)",0.75,69.8,71.8,"17,030",70.6
+0.01,CRC,"weighted, est. (LR)",1,55.7,60.9,"20,086",59.6
+0.01,Interval,"weighted, oracle",0,56.1,56.1,"21,782",54.9
+0.01,Interval,"weighted, oracle",0.25,49.5,49.4,"24,733",48.2
+0.01,Interval,"weighted, oracle",0.5,42.9,43.0,"28,415",41.8
+0.01,Interval,"weighted, oracle",0.75,34.9,36.3,"33,676",35.1
+0.01,Interval,"weighted, oracle",1,27.8,31.0,"39,394",29.8
+0.01,CRC,"weighted, oracle",0,89.8,89.7,"13,628",88.5
+0.01,CRC,"weighted, oracle",0.25,86.1,86.1,"14,200",84.9
+0.01,CRC,"weighted, oracle",0.5,80.6,80.7,"15,138",79.5
+0.01,CRC,"weighted, oracle",0.75,69.1,71.2,"17,173",70.0
+0.01,CRC,"weighted, oracle",1,55.3,60.6,"20,170",59.4
+0.05,Interval,"weighted, est. (LR)",0,76.3,76.3,"16,028",75.0
+0.05,Interval,"weighted, est. (LR)",0.25,73.0,73.0,"16,741",71.8
+0.05,Interval,"weighted, est. (LR)",0.5,68.7,68.4,"17,866",67.2
+0.05,Interval,"weighted, est. (LR)",0.75,60.6,60.5,"20,206",59.3
+0.05,Interval,"weighted, est. (LR)",1,52.1,53.1,"23,021",51.9
+0.05,CRC,"weighted, est. (LR)",0,100.0,99.8,"12,242",98.6
+0.05,CRC,"weighted, est. (LR)",0.25,99.9,99.8,"12,249",98.6
+0.05,CRC,"weighted, est. (LR)",0.5,99.1,99.0,"12,344",97.8
+0.05,CRC,"weighted, est. (LR)",0.75,95.9,95.9,"12,740",94.7
+0.05,CRC,"weighted, est. (LR)",1,87.5,89.3,"13,684",88.1
+0.05,Interval,"weighted, oracle",0,76.1,76.1,"16,068",74.8
+0.05,Interval,"weighted, oracle",0.25,72.9,72.9,"16,762",71.7
+0.05,Interval,"weighted, oracle",0.5,68.1,67.7,"18,044",66.5
+0.05,Interval,"weighted, oracle",0.75,60.3,60.2,"20,305",59.0
+0.05,Interval,"weighted, oracle",1,51.7,52.8,"23,167",51.5
+0.05,CRC,"weighted, oracle",0,100.0,99.8,"12,242",98.6
+0.05,CRC,"weighted, oracle",0.25,99.9,99.8,"12,250",98.6
+0.05,CRC,"weighted, oracle",0.5,99.0,98.9,"12,362",97.7
+0.05,CRC,"weighted, oracle",0.75,95.5,95.7,"12,779",94.4
+0.05,CRC,"weighted, oracle",1,86.9,88.8,"13,764",87.6
+0.1,Interval,"weighted, est. (LR)",0,82.6,82.5,"14,825",81.2
+0.1,Interval,"weighted, est. (LR)",0.25,80.8,80.7,"15,143",79.5
+0.1,Interval,"weighted, est. (LR)",0.5,78.0,77.8,"15,718",76.5
+0.1,Interval,"weighted, est. (LR)",0.75,71.7,71.4,"17,119",70.2
+0.1,Interval,"weighted, est. (LR)",1,64.0,64.4,"18,985",63.2
+0.1,CRC,"weighted, est. (LR)",0,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, est. (LR)",0.25,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, est. (LR)",0.5,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, est. (LR)",0.75,99.9,99.8,"12,253",98.5
+0.1,CRC,"weighted, est. (LR)",1,96.2,96.9,"12,615",95.7
+0.1,Interval,"weighted, oracle",0,82.4,82.3,"14,849",81.1
+0.1,Interval,"weighted, oracle",0.25,80.7,80.7,"15,154",79.4
+0.1,Interval,"weighted, oracle",0.5,77.5,77.2,"15,824",76.0
+0.1,Interval,"weighted, oracle",0.75,71.3,71.1,"17,201",69.8
+0.1,Interval,"weighted, oracle",1,63.6,64.0,"19,084",62.8
+0.1,CRC,"weighted, oracle",0,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, oracle",0.25,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, oracle",0.5,100.0,99.8,"12,242",98.6
+0.1,CRC,"weighted, oracle",0.75,99.8,99.7,"12,258",98.5
+0.1,CRC,"weighted, oracle",1,95.9,96.7,"12,643",95.5
+0.2,Interval,"weighted, est. (LR)",0,87.7,87.6,"13,959",86.3
+0.2,Interval,"weighted, est. (LR)",0.25,86.5,86.3,"14,159",85.1
+0.2,Interval,"weighted, est. (LR)",0.5,85.6,85.4,"14,306",84.2
+0.2,Interval,"weighted, est. (LR)",0.75,81.8,81.6,"14,987",80.3
+0.2,Interval,"weighted, est. (LR)",1,76.8,76.8,"15,919",75.6
+0.2,CRC,"weighted, est. (LR)",0,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, est. (LR)",0.25,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, est. (LR)",0.5,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, est. (LR)",0.75,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, est. (LR)",1,99.5,99.6,"12,274",98.4
+0.2,Interval,"weighted, oracle",0,87.6,87.5,"13,969",86.3
+0.2,Interval,"weighted, oracle",0.25,86.4,86.3,"14,163",85.1
+0.2,Interval,"weighted, oracle",0.5,85.4,85.2,"14,345",84.0
+0.2,Interval,"weighted, oracle",0.75,81.5,81.2,"15,046",80.0
+0.2,Interval,"weighted, oracle",1,76.4,76.5,"15,977",75.3
+0.2,CRC,"weighted, oracle",0,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, oracle",0.25,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, oracle",0.5,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, oracle",0.75,100.0,99.8,"12,242",98.6
+0.2,CRC,"weighted, oracle",1,99.5,99.6,"12,276",98.4

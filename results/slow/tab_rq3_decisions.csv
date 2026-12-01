@@ -1,0 +1,22 @@
+$s$,Rule,Weights,Wrong (marginal),Wrong among answered,P(sel. $>\alpha$),Deferred
+0,Interval,unweighted,0.0003 $\pm$ 0.0003,0.0006 $\pm$ 0.0005,0.00,0.439 $\pm$ 0.033
+0.5,Interval,unweighted,0.0014 $\pm$ 0.0006,0.0024 $\pm$ 0.0010,0.00,0.427 $\pm$ 0.029
+1,Interval,unweighted,0.0069 $\pm$ 0.0016,0.0121 $\pm$ 0.0023,0.79,0.432 $\pm$ 0.030
+0,Interval,"weighted, est. (LR)",0.0003 $\pm$ 0.0003,0.0006 $\pm$ 0.0005,0.00,0.437 $\pm$ 0.033
+0.5,Interval,"weighted, est. (LR)",0.0002 $\pm$ 0.0003,0.0005 $\pm$ 0.0006,0.00,0.563 $\pm$ 0.077
+1,Interval,"weighted, est. (LR)",0.0002 $\pm$ 0.0004,0.0006 $\pm$ 0.0009,0.00,0.722 $\pm$ 0.076
+0,CRC,unweighted,0.0097 $\pm$ 0.0026,0.0108 $\pm$ 0.0027,0.58,0.102 $\pm$ 0.016
+0.5,CRC,unweighted,0.0150 $\pm$ 0.0025,0.0166 $\pm$ 0.0026,0.98,0.100 $\pm$ 0.015
+1,CRC,unweighted,0.0395 $\pm$ 0.0037,0.0436 $\pm$ 0.0035,1.00,0.094 $\pm$ 0.016
+0,CRC,"weighted, oracle",0.0097 $\pm$ 0.0026,0.0108 $\pm$ 0.0027,0.58,0.102 $\pm$ 0.016
+0.5,CRC,"weighted, oracle",0.0069 $\pm$ 0.0033,0.0083 $\pm$ 0.0034,0.27,0.194 $\pm$ 0.066
+1,CRC,"weighted, oracle",0.0041 $\pm$ 0.0035,0.0067 $\pm$ 0.0046,0.16,0.447 $\pm$ 0.091
+0,CRC,"weighted, est. (LR)",0.0097 $\pm$ 0.0025,0.0108 $\pm$ 0.0026,0.58,0.102 $\pm$ 0.016
+0.5,CRC,"weighted, est. (LR)",0.0073 $\pm$ 0.0033,0.0088 $\pm$ 0.0035,0.30,0.185 $\pm$ 0.061
+1,CRC,"weighted, est. (LR)",0.0043 $\pm$ 0.0037,0.0070 $\pm$ 0.0049,0.19,0.443 $\pm$ 0.093
+0,LTT,unweighted,0.0052 $\pm$ 0.0021,0.0061 $\pm$ 0.0023,0.05,0.156 $\pm$ 0.033
+0.5,LTT,unweighted,0.0098 $\pm$ 0.0024,0.0114 $\pm$ 0.0025,0.74,0.151 $\pm$ 0.031
+1,LTT,unweighted,0.0307 $\pm$ 0.0045,0.0358 $\pm$ 0.0041,1.00,0.146 $\pm$ 0.032
+0,LTT+RS (exact bound),"weighted, oracle",0.0052 $\pm$ 0.0021,0.0061 $\pm$ 0.0023,0.05,0.156 $\pm$ 0.033
+0.5,LTT+RS (exact bound),"weighted, oracle",0.0000 $\pm$ 0.0000,0.0000 $\pm$ 0.0000,0.00,1.000 $\pm$ 0.000
+1,LTT+RS (exact bound),"weighted, oracle",0.0000 $\pm$ 0.0000,0.0000 $\pm$ 0.0000,0.00,1.000 $\pm$ 0.000

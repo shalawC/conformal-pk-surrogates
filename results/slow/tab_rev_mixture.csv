@@ -1,0 +1,8 @@
+Calibration set,ESS,Cov. $\alpha$=0.1,Infinite (\%),CRC def. (\%),CRC wrong (\%),LTT def. (\%)
+"source only, $n$=2000, LR weights",141,0.910 $\pm$ 0.030,1.4,44.3,0.43,100.0
+"target only, $n_t$=100",100,0.904 $\pm$ 0.026,0.0,42.2,0.89,100.0
+"pooled, 2000 source + 100 target, LR weights",359,0.901 $\pm$ 0.019,0.0,40.3,0.64,100.0
+"target only, $n_t$=200",200,0.901 $\pm$ 0.020,0.0,39.8,0.95,100.0
+"pooled, 2000 source + 200 target, LR weights",526,0.899 $\pm$ 0.015,0.0,39.8,0.79,100.0
+"target only, $n_t$=500",500,0.901 $\pm$ 0.014,0.0,38.3,0.97,100.0
+"pooled, 2000 source + 500 target, LR weights",948,0.899 $\pm$ 0.012,0.0,38.6,0.89,100.0

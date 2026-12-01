@@ -1,0 +1,9 @@
+Quantity,Main study (mean $\pm$ SD over resplits),Replicates: mean,SD between replicates,Range
+"Coverage, unweighted, $s$=1, $\alpha$=0.1",0.733 $\pm$ 0.011,0.740,0.013,0.727--0.754
+"Coverage, LR weights, $s$=1, $\alpha$=0.1",0.910 $\pm$ 0.030,0.913,0.015,0.894--0.933
+"Median width (mg/L), LR, $s$=1, $\alpha$=0.1",2.669 $\pm$ 0.540,2.67,0.36,2.30--3.22
+"Wrong rate, CRC LR, $s$=1, $\alpha$=0.01",0.0043 $\pm$ 0.0037,0.0049,0.0019,0.0030--0.0077
+"Deferred, CRC LR, $s$=0, $\alpha$=0.01",0.102 $\pm$ 0.016,0.085,0.009,0.073--0.099
+"Deferred, CRC LR, $s$=1, $\alpha$=0.01",0.443 $\pm$ 0.093,0.471,0.027,0.435--0.507
+"Deferred, interval LR, $s$=1, $\alpha$=0.1",0.360 $\pm$ 0.065,0.359,0.044,0.319--0.430
+Surrogate RMSE on source (mg/L),0.506 (one fit),0.528,0.037,0.500--0.583
